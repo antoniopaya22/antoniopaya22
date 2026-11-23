@@ -64,7 +64,7 @@ export const antonio = {
 | 2023 | [Securing the Software-Defined Perimeter Framework with Automated Security Configuration Deployment Systems](https://doi.org/10.2139/ssrn.4326496) | *SSRN* (preprint) |
 | 2022 | [Egida: Automated Security Configuration Deployment Systems with Early Error Detection](https://doi.org/10.1016/j.cose.2022.102638) | *Computers & Security* |
 
-<sub>Full list on <a href="https://scholar.google.es/citations?user=4bCBOysAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0003-3733-3805">ORCID</a> · <a href="https://www.researchgate.net/profile/Antonio-Paya-3">ResearchGate</a></sub>
+<sub>Full list on <a href="https://scholar.google.es/citations?user=4bCBOysAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0003-3733-3805">ORCID</a> · <a href="https://www.researchgate.net/profile/Antonio-Paya-Gonzalez-2">ResearchGate</a></sub>
 
 ### `$ cat stack.yaml`
 
