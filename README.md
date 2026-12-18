@@ -26,6 +26,12 @@ export const antonio = {
 } as const;
 ```
 
+### `$ ./start-here`
+
+- 🏗️ **A design decision:** [which identity should be allowed to apply a CI change?](https://antoniopaya22.github.io/en/architecture/iam-keyless-ci/) The same keyless CI design on AWS, Azure, Google Cloud and on-premises, with what each Terraform stack has actually been tested for.
+- 🧰 **A tool:** [go-rest-template](https://github.com/antoniopaya22/go-rest-template), a Go REST API you cut down to what you need. CI builds and tests nine generated variants.
+- 🔬 **A piece of research:** [Apollon](https://github.com/antoniopaya22/apollon). Run `apollon demo` on synthetic data first, then follow the separate path that reproduces the paper.
+
 ### `$ whoami`
 
 - 🏗️ **Software Architect** at [TheNextPangea](https://thenextpangea.com/): scalable cloud architectures on AWS, Azure and GCP, AI models in production, infrastructure as code with Terraform and Security by Design.
@@ -47,11 +53,12 @@ export const antonio = {
 
 | Repository | What it is | ⭐ |
 |---|---|---|
-| [**go-rest-template**](https://github.com/antoniopaya22/go-rest-template) | Modern Go 1.26 REST API template: chi, OpenAPI 3.1, JWT, PostgreSQL | ![stars](https://img.shields.io/github/stars/antoniopaya22/go-rest-template?style=flat-square&label=&color=0F1319&logo=github) |
+| [**cloud-reference-architectures**](https://github.com/antoniopaya22/cloud-reference-architectures) | 32 cloud architecture cases compared across AWS, Azure, Google Cloud and on-premises · [interactive](https://antoniopaya22.github.io/en/architecture/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/cloud-reference-architectures?style=flat-square&label=&color=0F1319&logo=github) |
+| [**go-rest-template**](https://github.com/antoniopaya22/go-rest-template) | Go REST API template you cut down to what you need: OpenAPI 3.1, JWT, PostgreSQL/SQLite · [docs](https://antoniopaya22.github.io/go-rest-template/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/go-rest-template?style=flat-square&label=&color=0F1319&logo=github) |
 | [**apollon**](https://github.com/antoniopaya22/apollon) | Defence against Adversarial ML attacks on IDS · [paper](https://doi.org/10.1016/j.cose.2023.103546) | ![stars](https://img.shields.io/github/stars/antoniopaya22/apollon?style=flat-square&label=&color=0F1319&logo=github) |
-| [**Software-Defined-Perimeter**](https://github.com/antoniopaya22/Software-Defined-Perimeter) | Automated, secure SDP deployments · [preprint](https://doi.org/10.2139/ssrn.4326496) | ![stars](https://img.shields.io/github/stars/antoniopaya22/Software-Defined-Perimeter?style=flat-square&label=&color=0F1319&logo=github) |
+| [**Secure-SDP**](https://github.com/antoniopaya22/Secure-SDP) | Software-Defined Perimeter in Go: Bridge-model controllers, SPA, dynamic hardening · [paper](https://doi.org/10.1007/s10207-024-00863-7) · [lab](https://github.com/antoniopaya22/Software-Defined-Perimeter) | ![stars](https://img.shields.io/github/stars/antoniopaya22/Secure-SDP?style=flat-square&label=&color=0F1319&logo=github) |
+| [**proteus**](https://github.com/antoniopaya22/proteus) | Certified network intrusion detection from conserved traffic evidence · [docs](https://antoniopaya22.github.io/proteus/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/proteus?style=flat-square&label=&color=0F1319&logo=github) |
 | [**egida**](https://github.com/Egida-Kassandra/egida) | DSL for highly secure infrastructure deployment · [paper](https://doi.org/10.1016/j.cose.2022.102638) | ![stars](https://img.shields.io/github/stars/Egida-Kassandra/egida?style=flat-square&label=&color=0F1319&logo=github) |
-| [**SimpleSDP**](https://github.com/antoniopaya22/SimpleSDP) | Simple Software-Defined Perimeter for Zero Trust access | ![stars](https://img.shields.io/github/stars/antoniopaya22/SimpleSDP?style=flat-square&label=&color=0F1319&logo=github) |
 | [**project-agent-harness**](https://github.com/antoniopaya22/project-agent-harness) | Harness for coding agents: verifiable backlog and roles | ![stars](https://img.shields.io/github/stars/antoniopaya22/project-agent-harness?style=flat-square&label=&color=0F1319&logo=github) |
 
 ### `$ cat publications.bib`
