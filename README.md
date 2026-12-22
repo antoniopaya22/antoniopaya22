@@ -31,6 +31,7 @@ export const antonio = {
 
 - 🏗️ **A design decision:** [which identity should be allowed to apply a CI change?](https://antoniopaya22.github.io/en/architecture/iam-keyless-ci/) The same keyless CI design on AWS, Azure, Google Cloud and on-premises, with what each Terraform stack has actually been tested for.
 - 🧰 **A tool:** [go-rest-template](https://github.com/antoniopaya22/go-rest-template), a Go REST API you cut down to what you need. CI builds and tests nine generated variants.
+- 🔎 **A detector:** [palimpsesto](https://github.com/antoniopaya22/palimpsesto) finds text that a document shows to a language model but not to a person. `pip install palimpsesto-scan`, then `palimpsesto scan file.pdf`.
 - 🔬 **A piece of research:** [Apollon](https://github.com/antoniopaya22/apollon). Run `apollon demo` on synthetic data first, then follow the separate path that reproduces the paper.
 
 ### `$ whoami`
@@ -83,27 +84,10 @@ export const antonio = {
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0F1319?style=flat-square&logo=kubernetes&logoColor=326CE5)
 ![Docker](https://img.shields.io/badge/Docker-0F1319?style=flat-square&logo=docker&logoColor=2496ED)
 ![Terraform](https://img.shields.io/badge/Terraform-0F1319?style=flat-square&logo=terraform&logoColor=844FBA)
-![Ansible](https://img.shields.io/badge/Ansible-0F1319?style=flat-square&logo=ansible&logoColor=EE0000)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F1319?style=flat-square&logo=githubactions&logoColor=2088FF)
-<br>
 ![Go](https://img.shields.io/badge/Go-0F1319?style=flat-square&logo=go&logoColor=00ADD8)
 ![Python](https://img.shields.io/badge/Python-0F1319?style=flat-square&logo=python&logoColor=3776AB)
-![.NET](https://img.shields.io/badge/.NET-0F1319?style=flat-square&logo=dotnet&logoColor=512BD4)
-![Rust](https://img.shields.io/badge/Rust-0F1319?style=flat-square&logo=rust&logoColor=E8EDF2)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F1319?style=flat-square&logo=typescript&logoColor=3178C6)
-![Node.js](https://img.shields.io/badge/Node.js-0F1319?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Spring](https://img.shields.io/badge/Spring-0F1319?style=flat-square&logo=spring&logoColor=6DB33F)
-![Astro](https://img.shields.io/badge/Astro-0F1319?style=flat-square&logo=astro&logoColor=BC52EE)
-![Angular](https://img.shields.io/badge/Angular-0F1319?style=flat-square&logo=angular&logoColor=DD0031)
-![React](https://img.shields.io/badge/React-0F1319?style=flat-square&logo=react&logoColor=61DAFB)
-<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-0F1319?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0F1319?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0F1319?style=flat-square&logo=scikitlearn&logoColor=F7931E)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F1319?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-0F1319?style=flat-square&logo=mongodb&logoColor=47A248)
-![Redis](https://img.shields.io/badge/Redis-0F1319?style=flat-square&logo=redis&logoColor=DC382D)
-![Kafka](https://img.shields.io/badge/Kafka-0F1319?style=flat-square&logo=apachekafka&logoColor=E8EDF2)
 
 ### `$ cat awards.txt`
 
