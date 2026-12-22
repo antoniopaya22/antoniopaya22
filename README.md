@@ -12,6 +12,7 @@
   <a href="https://scholar.google.es/citations?user=4bCBOysAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-0F1319?style=for-the-badge&logo=googlescholar&logoColor=5CE1E6" /></a>
   <a href="https://orcid.org/0000-0003-3733-3805"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0F1319?style=for-the-badge&logo=orcid&logoColor=B6FF3B" /></a>
   <a href="https://medium.com/@antonioalfa22"><img alt="Medium" src="https://img.shields.io/badge/Medium-0F1319?style=for-the-badge&logo=medium&logoColor=E8EDF2" /></a>
+  <a href="https://dev.to/antoniopaya22"><img alt="DEV" src="https://img.shields.io/badge/DEV-0F1319?style=for-the-badge&logo=devdotto&logoColor=E8EDF2" /></a>
   <a href="mailto:antoniopaya@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-0F1319?style=for-the-badge&logo=maildotru&logoColor=FFB86B" /></a>
 </p>
 
@@ -37,7 +38,7 @@ export const antonio = {
 - 🏗️ **Software Architect** at [TheNextPangea](https://thenextpangea.com/): scalable cloud architectures on AWS, Azure and GCP, AI models in production, infrastructure as code with Terraform and Security by Design.
 - 👨‍🏫 **Professor** at [UNIR](https://www.unir.net/) (since Sept 2026): Bachelor's Degree in Cybersecurity, Master's Degree in Cybersecurity, and Master's Degree in Digital Transformation through Disruptive Technologies.
 - 🎓 **PhD in Computer Science**, University of Oviedo: improving Software-Defined Perimeters with intrusion detection, identity management and defences against Adversarial Machine Learning.
-- 📝 Writer and editor at Better Programming and Coinmonks on Medium.
+- 📝 I write on [my site](https://antoniopaya22.github.io/en/writing/), [DEV](https://dev.to/antoniopaya22) and [Medium](https://medium.com/@antonioalfa22). I have also written and edited for Better Programming and Coinmonks.
 
 <table>
   <tr>
