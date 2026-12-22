@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Antonio Payá González — Software Architect, Professor at UNIR, PhD">
   <title>Antonio Payá González — Software Architect · Professor @ UNIR · PhD</title>
   <defs>
-    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0.1" stop-color="#B6FF3B"/><stop offset="0.9" stop-color="#5CE1E6"/></linearGradient>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="275" x2="430" y1="0" y2="0"><stop offset="0.1" stop-color="#B6FF3B"/><stop offset="0.9" stop-color="#5CE1E6"/></linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#232B35" stroke-width="1" opacity="0.6"/></pattern>
     <clipPath id="w"><rect x="1" y="1" width="998" height="358" rx="14"/></clipPath>
   </defs>
   <style>
-    @keyframes type { from { transform: translateX(0); } to { transform: translateX(var(--w)); } }
+    @keyframes type { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+    rect[style*="type"] { transform-box: fill-box; transform-origin: 100% 50%; }
     @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
     @keyframes blink { 50% { opacity: 0; } }
     @keyframes show { from { visibility: hidden; } to { visibility: visible; } }
@@ -26,8 +27,8 @@
     <circle r="3.5" fill="#B6FF3B"><animateMotion dur="3s" begin="0.0s" repeatCount="indefinite" path="M700,200 L760,110 L850,80 L930,140"/></circle><circle r="3.5" fill="#5CE1E6"><animateMotion dur="4s" begin="0.8s" repeatCount="indefinite" path="M780,270 L900,240 L960,300"/></circle><circle r="3.5" fill="#B6FF3B"><animateMotion dur="5s" begin="1.6s" repeatCount="indefinite" path="M760,110 L820,190 L900,240 L930,140"/></circle>
     <g><text x="40" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20"><tspan fill="#B6FF3B">$</tspan><tspan fill="#7D8794"> whoami</tspan></text>
     <rect x="39" y="72" width="100.0" height="28" fill="#0F1319" style="animation: type 0.8s steps(8) 0.3s both; --w: 100.0px"/></g>
-    <text x="38" y="168" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#E8EDF2">Antonio Payá</text>
-    <text x="38" y="236" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="url(#g)">González</text>
+    <text x="38" y="168" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#E8EDF2">Antonio <tspan fill="url(#g)">Payá</tspan></text>
+    <text x="38" y="236" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#E8EDF2">González</text>
     <g><text x="40" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20"><tspan fill="#B6FF3B">&gt;</tspan><tspan fill="#E8EDF2"> Software Architect · Professor @ UNIR · PhD</tspan></text>
     <rect x="39" y="264" width="544.0" height="28" fill="#0F1319" style="animation: type 2.0s steps(45) 2.1s both; --w: 544.0px"/></g>
     <rect class="caret" x="584.0" y="267" width="11" height="22" fill="#B6FF3B"/>
