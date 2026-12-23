@@ -6,6 +6,8 @@
   </picture>
 </a>
 
+<p align="center"><b>Secure software architecture, with code you can check.</b></p>
+
 <p align="center">
   <a href="https://antoniopaya22.github.io"><img alt="Website" src="https://img.shields.io/badge/~/antonio--paya-0F1319?style=for-the-badge&logo=gnubash&logoColor=B6FF3B" /></a>
   <a href="https://www.linkedin.com/in/antoniopaya22"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0F1319?style=for-the-badge&logo=linkedin&logoColor=5CE1E6" /></a>
@@ -20,7 +22,7 @@
 export const antonio = {
   name: 'Antonio Payá González',
   roles: ['Software Architect @ TheNextPangea', 'Professor @ UNIR'],
-  phd: { field: 'Software Engineering', university: 'University of Oviedo', year: 2025 },
+  phd: { field: 'Computer Science', university: 'University of Oviedo', year: 2025 },
   research: ['Software-Defined Perimeter', 'Zero Trust', 'Intrusion Detection', 'Adversarial ML'],
   location: 'Gijón, Asturias, Spain',
   openToCollab: true, // ✓
@@ -30,7 +32,7 @@ export const antonio = {
 ### `$ ./start-here`
 
 - 🏗️ **A design decision:** [which identity should be allowed to apply a CI change?](https://antoniopaya22.github.io/en/architecture/iam-keyless-ci/) The same keyless CI design on AWS, Azure, Google Cloud and on-premises, with what each Terraform stack has actually been tested for.
-- 🧰 **A tool:** [go-rest-template](https://github.com/antoniopaya22/go-rest-template), a Go REST API you cut down to what you need. CI builds and tests nine generated variants.
+- 🧰 **A tool:** [go-rest-template](https://github.com/antoniopaya22/go-rest-template), a Go REST API you cut down to what you need. CI builds and tests nine generated variants. ![stars](https://img.shields.io/github/stars/antoniopaya22/go-rest-template?style=flat-square&label=stars&color=0F1319&logo=github)
 - 🔎 **A detector:** [palimpsesto](https://github.com/antoniopaya22/palimpsesto) finds text that a document shows to a language model but not to a person. `pip install palimpsesto-scan`, then `palimpsesto scan file.pdf`.
 - 🔬 **A piece of research:** [Apollon](https://github.com/antoniopaya22/apollon). Run `apollon demo` on synthetic data first, then follow the separate path that reproduces the paper.
 
@@ -51,18 +53,16 @@ export const antonio = {
   </tr>
 </table>
 
-### `$ ls ~/projects`
+### `$ ls ~/research`
 
-| Repository | What it is | ⭐ |
-|---|---|---|
-| [**cloud-reference-architectures**](https://github.com/antoniopaya22/cloud-reference-architectures) | 32 cloud architecture cases compared across AWS, Azure, Google Cloud and on-premises · [interactive](https://antoniopaya22.github.io/en/architecture/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/cloud-reference-architectures?style=flat-square&label=&color=0F1319&logo=github) |
-| [**go-rest-template**](https://github.com/antoniopaya22/go-rest-template) | Go REST API template you cut down to what you need: OpenAPI 3.1, JWT, PostgreSQL/SQLite · [docs](https://antoniopaya22.github.io/go-rest-template/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/go-rest-template?style=flat-square&label=&color=0F1319&logo=github) |
-| [**apollon**](https://github.com/antoniopaya22/apollon) | Defence against Adversarial ML attacks on IDS · [paper](https://doi.org/10.1016/j.cose.2023.103546) | ![stars](https://img.shields.io/github/stars/antoniopaya22/apollon?style=flat-square&label=&color=0F1319&logo=github) |
-| [**Secure-SDP**](https://github.com/antoniopaya22/Secure-SDP) | Software-Defined Perimeter in Go: Bridge-model controllers, SPA, dynamic hardening · [paper](https://doi.org/10.1007/s10207-024-00863-7) · [lab](https://github.com/antoniopaya22/Software-Defined-Perimeter) | ![stars](https://img.shields.io/github/stars/antoniopaya22/Secure-SDP?style=flat-square&label=&color=0F1319&logo=github) |
-| [**proteus**](https://github.com/antoniopaya22/proteus) | Certified network intrusion detection from conserved traffic evidence · [docs](https://antoniopaya22.github.io/proteus/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/proteus?style=flat-square&label=&color=0F1319&logo=github) |
-| [**palimpsesto**](https://github.com/antoniopaya22/palimpsesto) | Finds text that a document shows to a language model but not to a person: hidden prompt injection in PDF, DOCX, HTML and LaTeX · [docs](https://antoniopaya22.github.io/palimpsesto/) | ![stars](https://img.shields.io/github/stars/antoniopaya22/palimpsesto?style=flat-square&label=&color=0F1319&logo=github) |
-| [**egida**](https://github.com/Egida-Kassandra/egida) | DSL for highly secure infrastructure deployment · [paper](https://doi.org/10.1016/j.cose.2022.102638) | ![stars](https://img.shields.io/github/stars/Egida-Kassandra/egida?style=flat-square&label=&color=0F1319&logo=github) |
-| [**project-agent-harness**](https://github.com/antoniopaya22/project-agent-harness) | Harness for coding agents: verifiable backlog and roles | ![stars](https://img.shields.io/github/stars/antoniopaya22/project-agent-harness?style=flat-square&label=&color=0F1319&logo=github) |
+Research code, besides Apollon:
+
+| Repository | What it is |
+|---|---|
+| [**Secure-SDP**](https://github.com/antoniopaya22/Secure-SDP) | Software-Defined Perimeter in Go: Bridge-model controllers, SPA, dynamic hardening · [paper](https://doi.org/10.1007/s10207-024-00863-7) · [lab](https://github.com/antoniopaya22/Software-Defined-Perimeter) |
+| [**iam-ids-sdp**](https://github.com/antoniopaya22/iam-ids-sdp) | Software-Defined Perimeter with Keycloak identity (MFA, RBAC) and intrusion detection per identity · [paper](https://doi.org/10.1007/s10207-025-01099-9) |
+| [**proteus**](https://github.com/antoniopaya22/proteus) | Certified network intrusion detection from conserved traffic evidence · [docs](https://antoniopaya22.github.io/proteus/) |
+| [**egida**](https://github.com/Egida-Kassandra/egida) | DSL for highly secure infrastructure deployment · [paper](https://doi.org/10.1016/j.cose.2022.102638) |
 
 ### `$ cat publications.bib`
 
