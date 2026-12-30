@@ -62,6 +62,7 @@ Research code, besides Apollon:
 | [**Secure-SDP**](https://github.com/antoniopaya22/Secure-SDP) | Software-Defined Perimeter in Go: Bridge-model controllers, SPA, dynamic hardening · [paper](https://doi.org/10.1007/s10207-024-00863-7) · [lab](https://github.com/antoniopaya22/Software-Defined-Perimeter) |
 | [**iam-ids-sdp**](https://github.com/antoniopaya22/iam-ids-sdp) | Software-Defined Perimeter with Keycloak identity (MFA, RBAC) and intrusion detection per identity · [paper](https://doi.org/10.1007/s10207-025-01099-9) |
 | [**proteus**](https://github.com/antoniopaya22/proteus) | Certified network intrusion detection from conserved traffic evidence · [docs](https://antoniopaya22.github.io/proteus/) |
+| [**compliant-but-broken**](https://github.com/antoniopaya22/compliant-but-broken) | Data and programs: what automated CIS hardening does to working Linux services · [DOI](https://doi.org/10.5281/zenodo.25759876) |
 | [**egida**](https://github.com/Egida-Kassandra/egida) | DSL for highly secure infrastructure deployment · [paper](https://doi.org/10.1016/j.cose.2022.102638) |
 
 ### `$ cat publications.bib`
